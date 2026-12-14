@@ -25,7 +25,7 @@
 ## 🎓 Academic & Course Projects
 ### 📈 3rd Year Modules:
 
-* [AI-Assisted Steganalysis (COMP H3011)](https://github.com/RoisinAylward/AIAssistedSteganalysis) - Tested whether an AI assistant can find hidden data in images as reliably as traditional steganalysis tools, by running Claude Opus 5.5, StegExpose and zsteg on the same blind set of 20 images. Built as a group project for *Digital Forensics*, and posted by our lecturer as an "excellent" example for the class.
+* [AI-Assisted Steganalysis and Digital Forensics (COMP H3011)](https://github.com/RoisinAylward/AIAssistedSteganalysis) - Tested whether an AI assistant can find hidden data in images as reliably as traditional steganalysis tools, by running Claude Opus 5.5, StegExpose and zsteg on the same blind set of 20 images. Built as a group project for *Digital Forensics*, and posted by our lecturer as an "excellent" example for the class.
   * **My Part:** Ran the AI-assisted analysis: made four of the stego images, wrote the prompt, ran Claude on all 22 files in separate chats, and ran three extra tests on its reliability.
   * **Results:** Claude found 4 of the 13 stego images and StegExpose and zsteg found 2 each, with no false alarms from any method. Claude's accuracy was highest (55%), but it changed its verdict on one file when the same file was run again.
   * **Evidence Handling:** Blind, shuffled dataset with SHA-256 hashes at every stage and a chain of custody log. My hash check caught the Claude app converting a BMP to a JPEG on upload.
